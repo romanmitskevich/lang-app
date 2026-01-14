@@ -1,0 +1,281 @@
+{
+    "authorization": {
+        "loginForm": {
+            "title": "Geben Sie die Website ein",
+            "loginButton": "Einloggen",
+            "loginMessage": "Sie haben noch kein Konto? Registrieren!"
+        },
+        "registrationForm": {
+            "title": "Anmeldung",
+            "usernamePlaceholder": "Benutzernamen eingeben",
+            "registrationButton": "Registrieren",
+            "registrationMessage": "Sie haben bereits ein Konto? Einloggen!",
+            "languageTitle": "Wähle eine Sprache zum Lernen"
+        },
+        "mailPlaceholder": "Geben sie ihre E-Mail Adresse ein",
+        "passwordPlaceholder": "Passwort eingeben",
+        "passwordRepeatPlaceholder": "Passwort wiederholen"
+    },
+    "validation": {
+        "addForm": {
+            "requiredMessage": "Füllen Sie alle Felder aus!",
+            "firstLangMessage": "Das erste Feld muss auf Englisch ausgefüllt werden!",
+            "secondLangMessage": "Das zweite Feld muss auf Russisch ausgefüllt werden!",
+            "thirdLangMessage": "Das dritte Feld muss auf Deutsch ausgefüllt werden!",
+            "fourthLangMessage": "Das vierte Feld muss auf Polnisch ausgefüllt werden!"
+        },
+        "removeForm": {
+            "requiredMessage": "Geben Sie ein Wort ein!",
+            "noWord": "Das Wort wurde nicht im Vokabular gefunden!"
+        },
+        "email": "Bitte geben Sie eine gültige Email-Adresse ein!",
+        "invalidEmail": "Die eingegebene E-Mail ist ungültig!",
+        "emailLength": "E-Mail darf maximal 50 Zeichen enthalten!",
+        "username": "Benutzernamen eingeben!",
+        "usernameMinLength": "Der Benutzername muss mindestens 3 Zeichen enthalten!",
+        "usernameMaxLength": "Der Benutzername muss weniger als 50 Zeichen lang sein!",
+        "usernameSpaces": "Der Benutzername darf keine Leerzeichen enthalten!",
+        "password": "Passwort eingeben!",
+        "repeatPassword": "Passwort wiederholen!",
+        "passwordSpaces": "Das Passwort darf keine Leerzeichen enthalten!",
+        "passwordLength": "Das Passwort muss mindestens 6 und weniger als 40 Zeichen enthalten!",
+        "nonEqualPasswords": "Die Passwörter stimmen nicht überein!",
+        "passwordMinLength": "Das Passwort muss mindestens 6 Zeichen enthalten!",
+        "passwordMaxLength": "Das Passwort muss weniger als 40 Zeichen lang sein!",
+        "minLength": "Das Wort muss mindestens 2 Zeichen enthalten!",
+        "maxLength": "Das Wort muss weniger als 40 Zeichen lang sein!",
+        "spaces": "Das Wort darf keine Leerzeichen enthalten!",
+        "emptyFields": "Für die Registrierung müssen Sie alle Felder ausfüllen!"
+    },
+    "nav": {
+        "main": "Hauptsächlich",
+        "vocabulary": "Wortschatz",
+        "games": "Spiele",
+        "rating": "Bewertung",
+        "login": "Einloggen"
+    },
+    "main": {
+        "titles": [
+            "Sprachen lernen mit EzLang!",
+            "Verwenden Sie einen Wortschatz zum Lernen!",
+            "Spielen Sie Spiele und sammeln Sie Punkte!"
+        ],
+        "subtitles": [
+            "Online-Lernen von Fremdsprachen mit Hilfe interessanter Aufgaben und Spiele jederzeit bequem für Sie.",
+            "Die Anwendung verfügt über ein Vokabular von 1000 Wörtern in einem übersichtlichen Format. Und fügen Sie auch Wörter zu Ihrem persönlichen Vokabular hinzu.",
+            "Wörter übersetzen, Sätze bilden, Wörter finden - lernen und entwickeln."
+        ],
+        "functionality": {
+            "title": "Verfügbare Funktionalität",
+            "cards": {
+                "titles": [
+                    "Wortschatz",
+                    "Persönlicher Wortschatz",
+                    "Spiele",
+                    "Benutzer-Bewertung"
+                ],
+                "content": [
+                    "Über 1.000 Vokabeln zum Lernen, aufgeteilt in Themen und Wortklassen sowie nach Schwierigkeitsgrad.",
+                    "Füllen Sie Ihren Wortschatz aus - fügen Sie die Wörter hinzu, auf die Sie achten möchten, und löschen Sie, wenn Sie das Wort bereits kennen.",
+                    "4 spannende Spiele zur Entwicklung von Gedächtnis, Denken und Achtsamkeit.",
+                    "Verfolgen Sie Ihren Fortschritt und den Fortschritt anderer Benutzer in der Benutzerbewertung."
+                ],
+                "free": "Ohne Registrierung verfügbar",
+                "authorization": "Einloggen erforderlich",
+                "follow": "Folgen"
+            }
+        }
+    },
+    "vocabulary": {
+        "editTitle": "Wortschatz bearbeiten:",
+        "sort": {
+            "sortTitle": "Sortiere nach:",
+            "alphabet": "Alphabet",
+            "difficulty": {
+                "all": "Alle Schwierigkeiten"
+            },
+            "wordClass": "Alle Wortklassen",
+            "personalVocabulary": "Mein Wortschatz"
+        },
+        "search": {
+            "title": "Wortschatzsuche:",
+            "clearFilters": "Alle Filter zurücksetzen"
+        },
+        "inputPlaceholder": "Geben Sie das Wort ein",
+        "topics": {
+            "title": "Themen",
+            "all": "Alle Themen"
+        },
+        "wordHeader": {
+            "en": "Englisch",
+            "ru": "Russisch",
+            "de": "Deutsch",
+            "pl": "Polieren",
+            "topic": "Thema",
+            "wordClass": "Wortklasse",
+            "difficulty": "Schwierigkeit"
+        },
+        "modal": {
+            "addTitle": "Das Wort wurde dem Vokabular hinzugefügt.",
+            "removeTitle": "Das Wort wurde aus dem Wortschatz entfernt.",
+            "undo": "Stornieren"
+        }
+    },
+    "admin": {
+        "actions": [
+            "Wort hinzufügen",
+            "Wort entfernen",
+            "Block",
+            "Freischalten"
+        ],
+        "addModal": {
+            "title": "Ein Wort hinzufügen",
+            "addButton": "Hinzufügen"
+        },
+        "removeModal": {
+            "title": "Entfernen eines Wortes",
+            "removeButton": "Entfernen"
+        },
+        "banModal": {
+            "titleBan": "Möchten Sie diesen Benutzer wirklich blockieren?",
+            "titleUnban": "Möchten Sie diesen Benutzer wirklich entsperren?",
+            "true": "Ja",
+            "false": "Nein"
+        }
+    },
+    "difficulties": [
+        "Einfach",
+        "Mittel",
+        "Hart"
+    ],
+    "gameScore": {
+        "correctAnswers": "Punkte für eine richtige Antwort:",
+        "amount": "Anzahl Aufgaben:"
+    },
+    "currentGameScore": {
+        "error": "Es gibt kein solches Wort!",
+        "userResults": "Gefundene Wörter:",
+        "currentScore": "Momentaner Punktestand:"
+    },
+    "games": {
+        "title": "Spiele",
+        "gameTitle": "Spiel {{game}}",
+        "cards": {
+            "titles": [
+                "Wort übersetzen",
+                "Satz machen",
+                "Finde Wörter",
+                "Füllwort"
+            ],
+            "texts": [
+                "Testen Sie Ihr Wissen über die Wortübersetzung.",
+                "Bilden Sie Sätze aus verfügbaren Wörtern.",
+                "Prüfen Sie Ihre Aufmerksamkeit, finden Sie alle Wörter.",
+                "Finden Sie Wörter und markieren Sie sie."
+            ],
+            "play": "Spielen"
+        },
+        "difficultyButtons": {
+            "title": "Schwierigkeit wählen"
+        },
+        "rules": {
+            "title": "Regeln:",
+            "rulesList": [
+                [
+                    "Auf dem Bildschirm erscheint ein Wort in der von Ihnen gewählten Fremdsprache",
+                    "Im Modus 'Wort eingeben' müssen Sie die Übersetzung dieses Wortes in das Eingabefeld schreiben und die Eingabetaste oder die Schaltfläche 'Weiter' drücken",
+                    "Die Schaltfläche 'Überspringen' verschiebt dieses Wort ans Ende",
+                    "Wenn Sie die Antwort nicht wissen, können Sie eine leere Zeichenfolge senden, aber die Anzahl der Punkte wird reduziert",
+                    "Wörter kann man auf jeden Fall in Buchstaben schreiben, Hauptsache man vergisst das Ende nicht",
+                    "Im Modus 'Wortauswahl' müssen Sie eine Antwort aus den vorgegebenen Optionen auswählen",
+                    "Am Ende des Spiels können Sie die Ergebnisse sehen"
+                ],
+                [
+                    "ein Satz erscheint auf dem Bildschirm",
+                    "Es ist notwendig, einen Satz aus Fremdwörtern zu sammeln, indem Sie auf das Wort klicken",
+                    "Nachdem Sie auf die Schaltfläche 'Prüfen' geklickt haben, können Sie das Ergebnis und die richtige Antwort sehen",
+                    "ein Wort kann aus dem letzten Satz entfernt werden, indem man einfach darauf klickt",
+                    "Die Schaltfläche 'Überspringen' verschiebt diesen Satz ans Ende",
+                    "Wenn Sie keinen Satz bilden können, klicken Sie auf die Schaltfläche 'Überprüfen', und Sie sehen die richtige Antwort."
+                ],
+                [
+                    "auf dem Bildschirm erscheint eine Reihe von Buchstaben in der von Ihnen gewählten Fremdsprache",
+                    "Wenn Sie ein Wort finden, schreiben Sie es in das Eingabefeld und drücken Sie die Eingabetaste oder die Schaltfläche 'Prüfen'",
+                    "Wenn Sie die Wörter nicht finden können, können Sie das Spiel beenden, indem Sie auf die Schaltfläche 'Spiel beenden' klicken",
+                    "Wenn Sie das Spiel beendet haben, ohne alle Wörter zu erraten, wird die Anzahl der Punkte reduziert",
+                    "Wörter können auf jeden Fall geschrieben werden"
+                ],
+                [
+                    "Füllwort erscheint auf dem Bildschirm in der von Ihnen gewählten Fremdsprache",
+                    "Wenn Sie ein Wort gefunden haben, dann wählen Sie es aus, indem Sie nacheinander auf jeden Buchstaben des Wortes klicken (die Auswahl eines Buchstabens kann durch erneutes Klicken aufgehoben werden)",
+                    "wenn das hervorgehobene Wort richtig ist, dann bekommst du Punkte",
+                    "Wörter können vertikal, horizontal und diagonal angezeigt werden, und das Wort kann auch in umgekehrter Reihenfolge geschrieben werden",
+                    "Wenn Sie die Wörter nicht finden können, können Sie das Spiel beenden, indem Sie auf die Schaltfläche 'Spiel beenden' klicken",
+                    "Wenn Sie das Spiel beenden, ohne alle Wörter zu erraten, wird die Anzahl der Punkte reduziert"
+                ]
+            ]
+        },
+        "startGame": [
+            "Spiel beginnen",
+            "Nochmal abspielen"
+        ],
+        "endGame": "Spiel beenden",
+        "addToVocabularyButton": "Zum Wortschatz",
+        "inputTitle": "Eingabefeld:",
+        "inputPlaceholder": "Übersetzung eingeben",
+        "inputWordPlaceholder": "Wort eingeben",
+        "nextButton": "Nächste",
+        "skipButton": "Überspringen",
+        "checkButton": "Überprüfen",
+        "noAnswer": "Keine Antwort",
+        "results": {
+            "title": "Spielergebnisse",
+            "score": {
+                "answers": "Antworten gegeben:",
+                "from": "aus",
+                "totalPoints": "Gesamtpunktzahl:"
+            },
+            "allWords": "Alle Worte",
+            "gamesPage": "Rufen Sie die Seite 'Spiele' auf"
+        },
+        "bannedMessage": "Du kannst das Spiel nicht starten, weil du vom Administrator gesperrt wurdest.",
+        "nonActiveMessage": "Sie können nur auf den einfachen Level des Spiels zugreifen, da Sie Ihr Konto nicht aktiviert haben.",
+        "translateWord": {
+            "wordToTranslate": "Wort zum Übersetzen:",
+            "inputMode": "Wort eingeben",
+            "selectionMode": "Wortauswahl"
+        },
+        "makeSentence": {
+            "sentencesTitles": [
+                "Satz:",
+                "Wörter aus einem Satz:",
+                "Ergebnis:",
+                "Deine Antwort:",
+                "Korrekte Antwort:"
+            ]
+        }
+    },
+    "rating": {
+        "username": "Nutzername",
+        "score": "Punktzahl"
+    },
+    "profile": {
+        "title": "Persönliches Profil",
+        "username": "Nutzername:",
+        "banned": "(vom Admin gesperrt)",
+        "mail": "Post:",
+        "activeMail": "(Mail bestätigt)",
+        "nonActiveMail": "(Bestätigungs-E-Mail)",
+        "score": "Anzahl der Punkte:",
+        "wordsAmount": "Anzahl der Wörter in einem persönlichen Wortschatz:",
+        "currentLanguageTitle": "Aktuelle Sprache",
+        "languageTitle": "Verfügbare Sprachen",
+        "personalVocabulary": "Gehen Sie zum persönlichen Wortschatz",
+        "logout": "Ausloggen"
+    },
+    "toasts": {
+        "siteLanguage": "Die Sprache der Seite wurde geändert!",
+        "learnLanguage": "Die Lernsprache wurde geändert!",
+        "fillwordLoadError": "Füllwort-Ladefehler. Versuchen Sie es erneut!"
+    }
+}

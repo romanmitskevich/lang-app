@@ -1,0 +1,1 @@
+export const useBurgerSelector = state => state.commonSlice.burgerIsOpen;

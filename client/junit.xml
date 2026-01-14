@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="94" failures="0" errors="0" time="4.334">
+  <testsuite name="gamesReducer" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:17" time="1.799" tests="39">
+    <testcase classname="gamesReducer Should return the initial state" name="gamesReducer Should return the initial state" time="0.004">
+    </testcase>
+    <testcase classname="gamesReducer setWords should handle undefined value" name="gamesReducer setWords should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setWords should handle null value" name="gamesReducer setWords should handle null value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setWords to an existing state" name="gamesReducer Should handle setWords to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setSentences should handle undefined value" name="gamesReducer setSentences should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setSentences should handle null value" name="gamesReducer setSentences should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setSentences to an existing state" name="gamesReducer Should handle setSentences to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentDifficulty should handle undefined value" name="gamesReducer setCurrentDifficulty should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentDifficulty should handle null value" name="gamesReducer setCurrentDifficulty should handle null value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCurrentDifficulty to an existing state" name="gamesReducer Should handle setCurrentDifficulty to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentWords should handle undefined value" name="gamesReducer setCurrentWords should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentWords should handle null value" name="gamesReducer setCurrentWords should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCurrentWords to an existing state" name="gamesReducer Should handle setCurrentWords to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setStartGame to an existing state" name="gamesReducer Should handle setStartGame to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setEndGameFalse to an existing state" name="gamesReducer Should handle setEndGameFalse to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setMatrix should handle undefined value" name="gamesReducer setMatrix should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setMatrix should handle null value" name="gamesReducer setMatrix should handle null value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setMatrix to an existing state" name="gamesReducer Should handle setMatrix to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentUserScore should handle undefined value" name="gamesReducer setCurrentUserScore should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentUserScore should handle null value" name="gamesReducer setCurrentUserScore should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCurrentUserScore to an existing state" name="gamesReducer Should handle setCurrentUserScore to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setUserAnswers should handle undefined value" name="gamesReducer setUserAnswers should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setUserAnswers should handle null value" name="gamesReducer setUserAnswers should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setUserAnswers to an existing state" name="gamesReducer Should handle setUserAnswers to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setUserInput should handle undefined value" name="gamesReducer setUserInput should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setUserInput should handle null value" name="gamesReducer setUserInput should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setUserInput to an existing state" name="gamesReducer Should handle setUserInput to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setUserError should handle undefined value" name="gamesReducer setUserError should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setUserError should handle null value" name="gamesReducer setUserError should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setUserError to an existing state" name="gamesReducer Should handle setUserError to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setEndGameState to an existing state" name="gamesReducer Should handle setEndGameState to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentTask should handle undefined value" name="gamesReducer setCurrentTask should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCurrentTask should handle null value" name="gamesReducer setCurrentTask should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCurrentTask to an existing state" name="gamesReducer Should handle setCurrentTask to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCurrentIndex to an existing state" name="gamesReducer Should handle setCurrentIndex to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCheckSentence should handle undefined value" name="gamesReducer setCheckSentence should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setCheckSentence should handle null value" name="gamesReducer setCheckSentence should handle null value" time="0">
+    </testcase>
+    <testcase classname="gamesReducer Should handle setCheckSentence to an existing state" name="gamesReducer Should handle setCheckSentence to an existing state" time="0">
+    </testcase>
+    <testcase classname="gamesReducer setInitialState should return the initial state" name="gamesReducer setInitialState should return the initial state" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="authorizationReducer" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:17" time="1.8" tests="8">
+    <testcase classname="authorizationReducer Should return the initial state" name="authorizationReducer Should return the initial state" time="0.003">
+    </testcase>
+    <testcase classname="authorizationReducer Should handle setAddRemoveWords to an initial state" name="authorizationReducer Should handle setAddRemoveWords to an initial state" time="0.001">
+    </testcase>
+    <testcase classname="authorizationReducer setAddRemoveWords should handle undefined value" name="authorizationReducer setAddRemoveWords should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="authorizationReducer setAddRemoveWords should handle null value" name="authorizationReducer setAddRemoveWords should handle null value" time="0.001">
+    </testcase>
+    <testcase classname="authorizationReducer Should handle setAddRemoveWords to an existing state" name="authorizationReducer Should handle setAddRemoveWords to an existing state" time="0">
+    </testcase>
+    <testcase classname="authorizationReducer setShowModal should handle undefined value" name="authorizationReducer setShowModal should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="authorizationReducer setShowModal should handle null value" name="authorizationReducer setShowModal should handle null value" time="0">
+    </testcase>
+    <testcase classname="authorizationReducer Should handle setShowModal to an existing state" name="authorizationReducer Should handle setShowModal to an existing state" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="validatePassword" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:19" time="0.344" tests="18">
+    <testcase classname="validatePassword Equal passwords" name="validatePassword Equal passwords" time="0.002">
+    </testcase>
+    <testcase classname="validatePassword NonEqual passwords" name="validatePassword NonEqual passwords" time="0.001">
+    </testcase>
+    <testcase classname="validatePassword Equal passwords with length &lt;= 5" name="validatePassword Equal passwords with length &lt;= 5" time="0">
+    </testcase>
+    <testcase classname="validatePassword Empty first password" name="validatePassword Empty first password" time="0.001">
+    </testcase>
+    <testcase classname="validatePassword Empty second password" name="validatePassword Empty second password" time="0">
+    </testcase>
+    <testcase classname="validatePassword Empty passwords" name="validatePassword Empty passwords" time="0">
+    </testcase>
+    <testcase classname="validatePassword Undefined first password" name="validatePassword Undefined first password" time="0.001">
+    </testcase>
+    <testcase classname="validatePassword Undefined second password" name="validatePassword Undefined second password" time="0">
+    </testcase>
+    <testcase classname="validatePassword Undefined passwords" name="validatePassword Undefined passwords" time="0.001">
+    </testcase>
+    <testcase classname="validatePassword Null first password" name="validatePassword Null first password" time="0">
+    </testcase>
+    <testcase classname="validatePassword Null second password" name="validatePassword Null second password" time="0">
+    </testcase>
+    <testcase classname="validatePassword Null passwords" name="validatePassword Null passwords" time="0">
+    </testcase>
+    <testcase classname="validateEmail Correct email" name="validateEmail Correct email" time="0.009">
+    </testcase>
+    <testcase classname="validateEmail Incorrect email" name="validateEmail Incorrect email" time="0.009">
+    </testcase>
+    <testcase classname="validateEmail Incorrect email" name="validateEmail Incorrect email" time="0.001">
+    </testcase>
+    <testcase classname="validateEmail Empty email" name="validateEmail Empty email" time="0">
+    </testcase>
+    <testcase classname="validateEmail Undefined email" name="validateEmail Undefined email" time="0">
+    </testcase>
+    <testcase classname="validateEmail Null email" name="validateEmail Null email" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="vocabularyReducer" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:19" time="0.43" tests="24">
+    <testcase classname="vocabularyReducer Should return the initial state" name="vocabularyReducer Should return the initial state" time="0.004">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentWordClass should handle undefined value" name="vocabularyReducer setCurrentWordClass should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentWordClass should handle null value" name="vocabularyReducer setCurrentWordClass should handle null value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentWordClass to an existing state" name="vocabularyReducer Should handle setCurrentWordClass to an existing state" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentTopic should handle undefined value" name="vocabularyReducer setCurrentTopic should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentTopic should handle null value" name="vocabularyReducer setCurrentTopic should handle null value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentTopic to an existing state" name="vocabularyReducer Should handle setCurrentTopic to an existing state" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentDifficulty should handle undefined value" name="vocabularyReducer setCurrentDifficulty should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentDifficulty should handle null value" name="vocabularyReducer setCurrentDifficulty should handle null value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentDifficulty to an existing state" name="vocabularyReducer Should handle setCurrentDifficulty to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentAlphabet to an existing state" name="vocabularyReducer Should handle setCurrentAlphabet to an existing state" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentPage should handle undefined value" name="vocabularyReducer setCurrentPage should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentPage should handle null value" name="vocabularyReducer setCurrentPage should handle null value" time="0.004">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentPage to an existing state" name="vocabularyReducer Should handle setCurrentPage to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setPersonalVocabulary should handle undefined value" name="vocabularyReducer setPersonalVocabulary should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setPersonalVocabulary should handle null value" name="vocabularyReducer setPersonalVocabulary should handle null value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setPersonalVocabulary to an existing state" name="vocabularyReducer Should handle setPersonalVocabulary to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentInput should handle undefined value" name="vocabularyReducer setCurrentInput should handle undefined value" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer setCurrentInput should handle null value" name="vocabularyReducer setCurrentInput should handle null value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setCurrentInput to an existing state" name="vocabularyReducer Should handle setCurrentInput to an existing state" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setLimit should handle undefined value" name="vocabularyReducer setLimit should handle undefined value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer setLimit should handle null value" name="vocabularyReducer setLimit should handle null value" time="0">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle setLimit to an existing state" name="vocabularyReducer Should handle setLimit to an existing state" time="0.001">
+    </testcase>
+    <testcase classname="vocabularyReducer Should handle clearState to an existing state" name="vocabularyReducer Should handle clearState to an existing state" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="commonReducer" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:19" time="0.427" tests="2">
+    <testcase classname="commonReducer Should return the initial state" name="commonReducer Should return the initial state" time="0.002">
+    </testcase>
+    <testcase classname="commonReducer Should handle setBurger to an existing state" name="commonReducer Should handle setBurger to an existing state" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="shuffleArray" errors="0" failures="0" skipped="0" timestamp="2023-03-27T07:03:19" time="0.373" tests="3">
+    <testcase classname="shuffleArray Shuffled array" name="shuffleArray Shuffled array" time="0.003">
+    </testcase>
+    <testcase classname="shuffleArray Undefined array" name="shuffleArray Undefined array" time="0.001">
+    </testcase>
+    <testcase classname="shuffleArray Null array" name="shuffleArray Null array" time="0">
+    </testcase>
+  </testsuite>
+</testsuites>

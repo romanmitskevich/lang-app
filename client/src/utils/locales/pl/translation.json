@@ -1,0 +1,281 @@
+{
+    "authorization": {
+        "loginForm": {
+            "title": "Wejdź na stronę",
+            "loginButton": "Zaloguj sie",
+            "loginMessage": "Nie masz jeszcze konta? Rejestr!"
+        },
+        "registrationForm": {
+            "title": "Rejestracja",
+            "usernamePlaceholder": "Wpisz nazwę użytkownika",
+            "registrationButton": "Rejestr",
+            "registrationMessage": "Posiadasz już konto? Zaloguj sie!",
+            "languageTitle": "Wybierz język, którego chcesz się uczyć"
+        },
+        "mailPlaceholder": "Wprowadź swój email",
+        "passwordPlaceholder": "Wprowadź hasło",
+        "passwordRepeatPlaceholder": "Powtórz hasło"
+    },
+    "validation": {
+        "addForm": {
+            "requiredMessage": "Wypełnij wszystkie pola!",
+            "firstLangMessage": "Pierwsze pole musi być wypełnione w języku angielskim!",
+            "secondLangMessage": "Drugie pole musi być wypełnione w języku rosyjskim!",
+            "thirdLangMessage": "Trzecie pole musi być wypełnione w języku niemieckim!",
+            "fourthLangMessage": "Czwarte pole musi być wypełnione po polsku!"
+        },
+        "removeForm": {
+            "requiredMessage": "Wpisz słowo!",
+            "noWord": "Słowo nie zostało znalezione w słowniku!"
+        },
+        "email": "Proszę podać poprawny adres e-mail!",
+        "invalidEmail": "Wprowadzony adres e-mail jest nieprawidłowy!",
+        "emailLength": "E-mail może zawierać maksymalnie 50 znaków!",
+        "username": "Wpisz nazwę użytkownika!",
+        "usernameMinLength": "Nazwa użytkownika musi zawierać co najmniej 3 znaki!",
+        "usernameMaxLength": "Nazwa użytkownika musi mieć mniej niż 50 znaków!",
+        "usernameSpaces": "Nazwa użytkownika nie może zawierać spacji!",
+        "password": "Wprowadź hasło!",
+        "repeatPassword": "Powtórz hasło!",
+        "passwordSpaces": "Hasło nie może zawierać spacji!",
+        "passwordLength": "Hasło musi zawierać co najmniej 6 i być krótsze niż 40 znaków!",
+        "nonEqualPasswords": "Hasło różni się!",
+        "passwordMinLength": "Hasło musi zawierać co najmniej 6 znaków!",
+        "passwordMaxLength": "Hasło musi mieć mniej niż 40 znaków!",
+        "minLength": "Słowo musi zawierać co najmniej 2 znaki!",
+        "maxLength": "Słowo musi mieć mniej niż 40 znaków!",
+        "spaces": "Słowo nie może zawierać spacji!",
+        "emptyFields": "Aby się zarejestrować, musisz wypełnić wszystkie pola!"
+    },
+    "nav": {
+        "main": "Główny",
+        "vocabulary": "Słownictwo",
+        "games": "Gry",
+        "rating": "Ocena",
+        "login": "Zaloguj sie"
+    },
+    "main": {
+        "titles": [
+            "Ucz się języków z EzLang!",
+            "Używaj słownictwa do nauki!",
+            "Graj w gry i zdobywaj punkty!"
+        ],
+        "subtitles": [
+            "Nauka języków obcych online za pomocą ciekawych zadań i gier w dogodnym dla Ciebie czasie.",
+            "Aplikacja zawiera słownictwo składające się z 1000 słów w łatwym do przeglądania formacie. A także dodaj słowa do swojego osobistego słownictwa.",
+            "Tłumacz słowa, twórz zdania, znajduj słowa - ucz się i rozwijaj."
+        ],
+        "functionality": {
+            "title": "Dostępna funkcjonalność",
+            "cards": {
+                "titles": [
+                    "Słownictwo",
+                    "Słownictwo osobiste",
+                    "Gry",
+                    "Ocena użytkownika"
+                ],
+                "content": [
+                    "Ponad 1000 słów do nauki, podzielonych na tematy i klasy słów, a także według poziomu trudności.",
+                    "Uzupełnij swoje słownictwo - dodaj słowa, na które chcesz zwrócić uwagę i usuń, jeśli już je znasz.",
+                    "4 ekscytujące gry rozwijające pamięć, myślenie i uważność.",
+                    "Śledź swoje postępy i postępy innych użytkowników w ocenie użytkowników."
+                ],
+                "free": "Dostępne bez rejestracji",
+                "authorization": "Trzeba się zalogować",
+                "follow": "Podążać"
+            }
+        }
+    },
+    "vocabulary": {
+        "editTitle": "Edycja słownictwa:",
+        "sort": {
+            "sortTitle": "Sortuj według:",
+            "alphabet": "Alfabet",
+            "difficulty": {
+                "all": "Wszystkie trudności"
+            },
+            "wordClass": "Wszystkie klasy słów",
+            "personalVocabulary": "Moje słownictwo"
+        },
+        "search": {
+            "title": "Wyszukiwanie słownictwa:",
+            "clearFilters": "Zresetuj wszystkie filtry"
+        },
+        "inputPlaceholder": "Wpisz słowo",
+        "topics": {
+            "title": "Tematy",
+            "all": "Wszystkie tematy"
+        },
+        "wordHeader": {
+            "en": "Angielski",
+            "ru": "Rosyjski",
+            "de": "Niemiecki",
+            "pl": "Polski",
+            "topic": "Temat",
+            "wordClass": "Klasa słowa",
+            "difficulty": "Trudność"
+        },
+        "modal": {
+            "addTitle": "Słowo zostało dodane do słownika.",
+            "removeTitle": "Słowo zostało usunięte ze słownika.",
+            "undo": "Anulować"
+        }
+    },
+    "admin": {
+        "actions": [
+            "Dodaj słowo",
+            "Usuń słowo",
+            "Blok",
+            "Odblokować"
+        ],
+        "addModal": {
+            "title": "Dodanie słowa",
+            "addButton": "Dodać"
+        },
+        "removeModal": {
+            "title": "Usuwanie słowa",
+            "removeButton": "Usunąć"
+        },
+        "banModal": {
+            "titleBan": "Czy na pewno chcesz zablokować tego użytkownika?",
+            "titleUnban": "Czy na pewno chcesz odblokować tego użytkownika?",
+            "true": "Tak",
+            "false": "Nie"
+        }
+    },
+    "difficulties": [
+        "Łatwy",
+        "Średni",
+        "Wysoki"
+    ],
+    "gameScore": {
+        "correctAnswers": "Punkty za poprawną odpowiedź:",
+        "amount": "Liczba zadań:"
+    },
+    "currentGameScore": {
+        "error": "Nie ma takiego słowa!",
+        "userResults": "Znalezione słowa:",
+        "currentScore": "Obecny wynik:"
+    },
+    "games": {
+        "title": "Gry",
+        "gameTitle": "Gra {{game}}",
+        "cards": {
+            "titles": [
+                "Przetłumacz słowo",
+                "Ułóż zdanie",
+                "Znajdź słowa",
+                "Wypełnij słowo"
+            ],
+            "texts": [
+                "Sprawdź swoją wiedzę na temat tłumaczenia słów.",
+                "Ułóż zdania z dostępnych wyrazów.",
+                "Sprawdź swoją uważność, znajdź wszystkie słowa.",
+                "Znajdź słowa i zaznacz je."
+            ],
+            "play": "Grać"
+        },
+        "difficultyButtons": {
+            "title": "Wybierz poziom trudności"
+        },
+        "rules": {
+            "title": "Zasady:",
+            "rulesList": [
+                [
+                    "na ekranie pojawia się słowo w wybranym przez Ciebie języku obcym",
+                    "w trybie 'Wpisz słowo' należy wpisać tłumaczenie tego słowa w polu tekstowym i nacisnąć Enter lub przycisk 'Dalej'",
+                    "przycisk 'Pomiń' przenosi to słowo na koniec",
+                    "jeśli nie znasz odpowiedzi, możesz wysłać pusty ciąg znaków, ale liczba punktów zostanie zmniejszona",
+                    "słowa można pisać literami dowolnego przypadku, najważniejsze jest, aby nie zapomnieć o zakończeniu",
+                    "w trybie 'Wybór słowa' należy wybrać odpowiedź z podanych opcji",
+                    "pod koniec gry widać wyniki"
+                ],
+                [
+                    "na ekranie pojawia się zdanie",
+                    "konieczne jest ułożenie zdania z wyrazów obcych poprzez kliknięcie na wyraz",
+                    "po kliknięciu przycisku 'Sprawdź' możesz zobaczyć wynik i poprawną odpowiedź",
+                    "słowo można usunąć z ostatniego zdania po prostu klikając na nie",
+                    "przycisk 'Pomiń' przenosi to zdanie na koniec",
+                    "jeśli nie możesz ułożyć zdania, kliknij przycisk 'Sprawdź', a zobaczysz poprawną odpowiedź"
+                ],
+                [
+                    "na ekranie pojawia się zestaw liter w wybranym języku obcym",
+                    "jeśli znajdziesz słowo, wpisz je w polu tekstowym i naciśnij Enter lub przycisk 'Sprawdź'",
+                    "jeśli nie możesz znaleźć słów, możesz zakończyć grę, klikając przycisk 'Zakończ grę'",
+                    "jeśli ukończyłeś grę bez odgadnięcia wszystkich słów, to liczba punktów zostanie zmniejszona",
+                    "słowa można pisać w każdym przypadku"
+                ],
+                [
+                    "wypełnienie pojawia się na ekranie w wybranym przez Ciebie języku obcym",
+                    "jeśli znalazłeś słowo, to klikając po kolei na każdą literę tego słowa, wybierz je (wybór litery można anulować, klikając ponownie)",
+                    "jeśli podświetlone słowo jest poprawne, to otrzymasz punkty",
+                    "słowa mogą być wyświetlane w pionie, poziomie i ukośnie, a słowo można również zapisać w odwrotnej kolejności",
+                    "jeśli nie możesz znaleźć słów, możesz zakończyć grę, klikając przycisk 'Zakończ grę'",
+                    "jeśli zakończysz grę bez odgadnięcia wszystkich słów, liczba punktów zostanie zmniejszona"
+                ]
+            ]
+        },
+        "startGame": [
+            "Rozpocząć grę",
+            "Zagraj ponownie"
+        ],
+        "endGame": "Koniec gry",
+        "addToVocabularyButton": "Do słownictwa",
+        "inputTitle": "Pole wejściowe:",
+        "inputPlaceholder": "Wprowadź tłumaczenie",
+        "inputWordPlaceholder": "Wpisz słowo",
+        "nextButton": "Następny",
+        "skipButton": "Pominąć",
+        "checkButton": "Sprawdzać",
+        "noAnswer": "Brak odpowiedzi",
+        "results": {
+            "title": "Wyniki gry",
+            "score": {
+                "answers": "Udzielone odpowiedzi:",
+                "from": "z",
+                "totalPoints": "Suma punktów:"
+            },
+            "allWords": "Wszystkie słowa",
+            "gamesPage": "Przejdź do strony 'Gry'"
+        },
+        "bannedMessage": "Nie możesz rozpocząć gry, ponieważ zostałeś zbanowany przez administratora.",
+        "nonActiveMessage": "Możesz uzyskać dostęp tylko do łatwego poziomu gry, ponieważ nie aktywowałeś swojego konta.",
+        "translateWord": {
+            "wordToTranslate": "Słowo do przetłumaczenia:",
+            "inputMode": "Wpisz słowo",
+            "selectionMode": "Wybór słowa"
+        },
+        "makeSentence": {
+            "sentencesTitles": [
+                "Zdanie:",
+                "Słowa ze zdania:",
+                "Wynik:",
+                "Twoja odpowiedź:",
+                "Poprawna odpowiedź:"
+            ]
+        }
+    },
+    "rating": {
+        "username": "Nazwa użytkownika",
+        "score": "Punktacja"
+    },
+    "profile": {
+        "title": "Profil osobisty",
+        "username": "Nazwa użytkownika:",
+        "banned": "(zbanowany przez admina)",
+        "mail": "Poczta:",
+        "activeMail": "(poczta potwierdzona)",
+        "nonActiveMail": "(potwierdź email)",
+        "score": "Liczba punktów:",
+        "wordsAmount": "Liczba słów w słowniku osobistym:",
+        "currentLanguageTitle": "Bieżący język",
+        "languageTitle": "Dostępne języki",
+        "personalVocabulary": "Przejdź do osobistego słownictwa",
+        "logout": "Wyloguj"
+    },
+    "toasts": {
+        "siteLanguage": "Język strony został zmieniony!",
+        "learnLanguage": "Język nauki został zmieniony!",
+        "fillwordLoadError": "Błąd ładowania słowa wypełniającego. Spróbuj ponownie!"
+    }
+}

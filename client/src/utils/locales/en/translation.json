@@ -1,0 +1,281 @@
+{
+    "authorization": {
+        "loginForm": {
+            "title": "Enter the site",
+            "loginButton": "Log in",
+            "loginMessage": "Don't have an account yet? Register!"
+        },
+        "registrationForm": {
+            "title": "Registration",
+            "usernamePlaceholder": "Enter username",
+            "registrationButton": "Register",
+            "registrationMessage": "Already have an account? Log in!",
+            "languageTitle": "Choose a language to learn"
+        },
+        "mailPlaceholder": "Enter your email",
+        "passwordPlaceholder": "Enter password",
+        "passwordRepeatPlaceholder": "Repeat password"
+    },
+    "validation": {
+        "addForm": {
+            "requiredMessage": "Fill in all the fields!",
+            "firstLangMessage": "The first field must be filled in English!",
+            "secondLangMessage": "The second field must be filled in Russian!",
+            "thirdLangMessage": "The third field must be filled in German!",
+            "fourthLangMessage": "The fourth field must be filled in Polish!"
+        },
+        "removeForm": {
+            "requiredMessage": "Enter a word!",
+            "noWord": "The word was not found in the vocabulary!"
+        },
+        "email": "Please enter a valid email!",
+        "invalidEmail": "The email you entered is not valid!",
+        "emailLength": "Email can contain maximum 50 characters!",
+        "username": "Enter username!",
+        "usernameMinLength": "The username must contain at least 3 characters!",
+        "usernameMaxLength": "The username must be less than 50 characters!",
+        "usernameSpaces": "The username cannot contain spaces!",
+        "password": "Enter password!",
+        "repeatPassword": "Repeat password!",
+        "passwordSpaces": "The password cannot contain spaces!",
+        "passwordLength": "The password must contain at least 6 and be less than 40 characters!",
+        "nonEqualPasswords": "Password mismatch!",
+        "passwordMinLength": "The password must contain at least 6 characters!",
+        "passwordMaxLength": "The password must be less than 40 characters!",
+        "minLength": "The word must contain at least 2 characters!",
+        "maxLength": "The word must be less than 40 characters!",
+        "spaces": "The word cannot contain spaces!",
+        "emptyFields": "You must fill in all the fields for registration!"
+    },
+    "nav": {
+        "main": "Main",
+        "vocabulary": "Vocabulary",
+        "games": "Games",
+        "rating": "Rating",
+        "login": "Log in"
+    },
+    "main": {
+        "titles": [
+            "Learn languages with EzLang!",
+            "Use a vocabulary for learning!",
+            "Play games and get points!"
+        ],
+        "subtitles": [
+            "Online learning of foreign languages with the help of interesting tasks and games at any time convenient for you.",
+            "The application has a vocabulary of 1000 words in an easy-to-view format. And also add words to your personal vocabulary.",
+            "Translate words, make sentences, find words - learn and develop."
+        ],
+        "functionality": {
+            "title": "Available functionality",
+            "cards": {
+                "titles": [
+                    "Vocabulary",
+                    "Personal vocabulary",
+                    "Games",
+                    "User rating"
+                ],
+                "content": [
+                    "Over 1,000 words to learn, divided into topics and word classes, as well as by level of difficulty.",
+                    "Fill in your vocabulary - add the words you want to pay attention to and delete if you already know the word.",
+                    "4 exciting games to develop memory, thinking and mindfulness.",
+                    "Track your progress and the progress of other users in the user rating."
+                ],
+                "free": "Available without registration",
+                "authorization": "Need to log in",
+                "follow": "Follow"
+            }
+        }
+    },
+    "vocabulary": {
+        "editTitle": "Vocabulary editing:",
+        "sort": {
+            "sortTitle": "Sort by:",
+            "alphabet": "Alphabet",
+            "difficulty": {
+                "all": "All difficulties"
+            },
+            "wordClass": "All word classes",
+            "personalVocabulary": "My vocabulary"
+        },
+        "search": {
+            "title": "Vocabulary search:",
+            "clearFilters": "Reset all filters"
+        },
+        "inputPlaceholder": "Enter the word",
+        "topics": {
+            "title": "Topics",
+            "all": "All topics"
+        },
+        "wordHeader": {
+            "en": "English",
+            "ru": "Russian",
+            "de": "German",
+            "pl": "Polish",
+            "topic": "Topic",
+            "wordClass": "Word class",
+            "difficulty": "Difficulty"
+        },
+        "modal": {
+            "addTitle": "The word has been added to the vocabulary.",
+            "removeTitle": "The word has been removed from the vocabulary.",
+            "undo": "Cancel"
+        }
+    },
+    "admin": {
+        "actions": [
+            "Add word",
+            "Remove word",
+            "Ban",
+            "Unban"
+        ],
+        "addModal": {
+            "title": "Adding a word",
+            "addButton": "Add"
+        },
+        "removeModal": {
+            "title": "Removing a word",
+            "removeButton": "Remove"
+        },
+        "banModal": {
+            "titleBan": "Are you sure you want to block this user?",
+            "titleUnban": "Are you sure you want to unblock this user?",
+            "true": "Yes",
+            "false": "No"
+        }
+    },
+    "difficulties": [
+        "Easy",
+        "Medium",
+        "Hard"
+    ],
+    "gameScore": {
+        "correctAnswers": "Points for a correct answer:",
+        "amount": "Number of tasks:"
+    },
+    "currentGameScore": {
+        "error": "There is no such word!",
+        "userResults": "Found words:",
+        "currentScore": "Current score:"
+    },
+    "games": {
+        "title": "Games",
+        "gameTitle": "Game {{game}}",
+        "cards": {
+            "titles": [
+                "Translate word",
+                "Make sentence",
+                "Find words",
+                "Fillword"
+            ],
+            "texts": [
+                "Test your knowledge of word translation.",
+                "Make up sentences from available words.",
+                "Check your attentiveness, find all words.",
+                "Find words and highlight them."
+            ],
+            "play": "Play"
+        },
+        "difficultyButtons": {
+            "title": "Select difficulty"
+        },
+        "rules": {
+            "title": "Rules:",
+            "rulesList": [
+                [
+                    "a word appears on the screen in the foreign language you have chosen",
+                    "in the 'Enter word' mode, you must write the translation of this word in the input field and press Enter or the 'Next' button",
+                    "the 'Skip' button moves this word to the end",
+                    "if you do not know the answer, you can send an empty string, but the number of points will be reduced",
+                    "words can be written in letters of any case, the main thing is not to forget about the ending",
+                    "in the 'Word selection' mode, you must choose an answer from the given options",
+                    "at the end of the game you can see the results"
+                ],
+                [
+                    "a sentence appears on the screen",
+                    "it is necessary to collect a sentence from foreign words by clicking on the word",
+                    "after clicking the 'Check' button, you can see the result and the correct answer",
+                    "a word can be removed from the final sentence by simply clicking on it",
+                    "the 'Skip' button moves this sentence to the end",
+                    "if you can't make a sentence, then click the 'Check' button and you will see the correct answer"
+                ],
+                [
+                    "on the screen appears a set of letters in your chosen foreign language",
+                    "if you find a word, write it in the input field and press Enter or the 'Check' button",
+                    "if you can't find the words, you can end the game by clicking the 'End game' button",
+                    "if you finished the game without guessing all the words, then the number of points will be reduced",
+                    "words can be written in any case"
+                ],
+                [
+                    "fillword appears on the screen in the foreign language you have chosen",
+                    "if you found a word, then by clicking on each letter of the word in turn, select it (the selection of a letter can be canceled by clicking again)",
+                    "if the highlighted word is correct, then you will get points",
+                    "words can be displayed vertically, horizontally and diagonally, and the word can also be written in the reverse order",
+                    "if you can't find the words, you can end the game by clicking the 'End game' button",
+                    "if you finish the game without guessing all the words, then the number of points will be reduced"
+                ]
+            ]
+        },
+        "startGame": [
+            "Start game",
+            "Play again"
+        ],
+        "endGame": "End game",
+        "addToVocabularyButton": "To vocabulary",
+        "inputTitle": "Input field:",
+        "inputPlaceholder": "Enter translation",
+        "inputWordPlaceholder": "Enter word",
+        "nextButton": "Next",
+        "skipButton": "Skip",
+        "checkButton": "Check",
+        "noAnswer": "No answer",
+        "results": {
+            "title": "Game results",
+            "score": {
+                "answers": "Answers given:",
+                "from": "from",
+                "totalPoints": "Total points:"
+            },
+            "allWords": "All words",
+            "gamesPage": "Go to the 'Games' page"
+        },
+        "bannedMessage": "You cannot start the game because you have been banned by the administrator.",
+        "nonActiveMessage": "You can only access the easy level of the game, since you have not activated your account.",
+        "translateWord": {
+            "wordToTranslate": "Word to translate:",
+            "inputMode": "Enter word",
+            "selectionMode": "Word selection"
+        },
+        "makeSentence": {
+            "sentencesTitles": [
+                "Sentence:",
+                "Words from a sentence:",
+                "Result:",
+                "Your Answer:",
+                "Correct answer:"
+            ]
+        }
+    },
+    "rating": {
+        "username": "Username",
+        "score": "Score"
+    },
+    "profile": {
+        "title": "Personal profile",
+        "username": "Username:",
+        "banned": "(banned by admin)",
+        "mail": "Mail:",
+        "activeMail": "(mail confirmed)",
+        "nonActiveMail": "(confirm email)",
+        "score": "Number of points:",
+        "wordsAmount": "Number of words in a personal vocabulary:",
+        "currentLanguageTitle": "Current language",
+        "languageTitle": "Available languages",
+        "personalVocabulary": "Go to personal vocabulary",
+        "logout": "Logout"
+    },
+    "toasts": {
+        "siteLanguage": "The language of the site has been changed!",
+        "learnLanguage": "The learning language has been changed!",
+        "fillwordLoadError": "Fillword loading error. Try again!"
+    }
+}
